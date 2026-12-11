@@ -1,0 +1,15 @@
+{
+    "complementary--chevron-left--g1": 0,
+    "complementary--chevron-right--g1": 1,
+    "information--parking--g1": 2,
+    "information--pedestrians-crossing--g1": 3,
+    "regulatory--keep-right--g1": 4,
+    "regulatory--maximum-speed-limit-40--g1": 5,
+    "regulatory--no-entry--g1": 6,
+    "regulatory--no-parking--g1": 7,
+    "regulatory--no-stopping--g15": 8,
+    "regulatory--priority-road--g4": 9,
+    "regulatory--stop--g1": 10,
+    "regulatory--yield--g1": 11,
+    "warning--pedestrians-crossing--g4": 12
+}
